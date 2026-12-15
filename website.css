@@ -16,7 +16,7 @@
 * { box-sizing: border-box; }
 html { scroll-behavior: smooth; }
 body { margin: 0; color: var(--text); background: var(--paper); font: 400 16px/1.65 "DM Sans", sans-serif; }
-body::before { content:""; position:fixed; inset:0; z-index:-2; background:url("assets/smart-warehouse-bg.jpg") center/cover no-repeat; }
+body::before { content:""; position:fixed; inset:0; z-index:-2; background:url("assets/african-engineering-bg.jpg") center/cover no-repeat; }
 body::after { content:""; position:fixed; inset:0; z-index:-1; pointer-events:none; background:linear-gradient(180deg,rgba(9,14,21,.82) 0%,rgba(9,14,21,.74) 45%,rgba(9,14,21,.9) 100%); }
 button, input, select { font: inherit; }
 button, a { -webkit-tap-highlight-color: transparent; }
@@ -40,7 +40,7 @@ h1, h2, h3, .logo strong { font-family: "Manrope", sans-serif; }
 .site-header nav .nav-cta { margin-left: 6px; padding: 11px 16px; background: var(--green); color: #062016; }
 .menu-toggle { display: none; border: 1px solid rgba(255,255,255,.2); border-radius: 9px; background: rgba(255,255,255,.07); color: #fff; padding: 8px 12px; }
 
-.hero { position: relative; min-height: 760px; display: grid; grid-template-columns: minmax(0,1fr) minmax(420px,.9fr); gap: 70px; align-items: center; overflow: hidden; padding: 150px max(32px,calc((100% - 1240px)/2)) 90px; background: linear-gradient(90deg,rgba(11,18,27,.96) 0%,rgba(11,18,27,.77) 52%,rgba(11,18,27,.28) 100%),url("assets/smart-warehouse-bg.jpg") center/cover no-repeat; color: #fff; }
+.hero { position: relative; min-height: 760px; display: grid; grid-template-columns: minmax(0,1fr) minmax(420px,.9fr); gap: 70px; align-items: center; overflow: hidden; padding: 150px max(32px,calc((100% - 1240px)/2)) 90px; background: linear-gradient(90deg,rgba(11,18,27,.96) 0%,rgba(11,18,27,.77) 52%,rgba(11,18,27,.28) 100%),url("assets/african-engineering-bg.jpg") center/cover no-repeat; color: #fff; }
 .hero::before { content: ""; position: absolute; inset: 0; opacity: .2; background-image: linear-gradient(rgba(255,255,255,.06) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.06) 1px,transparent 1px); background-size: 54px 54px; mask-image: linear-gradient(to right,transparent,black 45%,black); }
 .hero-copy, .hero-visual { position: relative; z-index: 1; }
 .eyebrow { display: inline-flex; align-items: center; gap: 9px; margin-bottom: 22px; color: #f5cd79; font-size: 12px; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; }
