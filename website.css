@@ -40,9 +40,9 @@ h1, h2, h3, .logo strong { font-family: "Manrope", sans-serif; }
 .site-header nav .nav-cta { margin-left: 6px; padding: 11px 16px; background: var(--green); color: #062016; }
 .menu-toggle { display: none; border: 1px solid rgba(255,255,255,.2); border-radius: 9px; background: rgba(255,255,255,.07); color: #fff; padding: 8px 12px; }
 
-.hero { position: relative; min-height: 760px; display: grid; grid-template-columns: minmax(0,1fr) minmax(420px,.9fr); gap: 70px; align-items: center; overflow: hidden; padding: 150px max(32px,calc((100% - 1240px)/2)) 90px; background: linear-gradient(90deg,rgba(11,18,27,.96) 0%,rgba(11,18,27,.77) 52%,rgba(11,18,27,.28) 100%),url("assets/african-engineering-bg.jpg") center/cover no-repeat; color: #fff; }
+.hero { position: relative; min-height: 760px; display: flex; align-items: center; overflow: hidden; padding: 150px max(32px,calc((100% - 1240px)/2)) 90px; background: linear-gradient(90deg,rgba(11,18,27,.96) 0%,rgba(11,18,27,.77) 52%,rgba(11,18,27,.28) 100%),url("assets/african-engineering-bg.jpg") center/cover no-repeat; color: #fff; }
 .hero::before { content: ""; position: absolute; inset: 0; opacity: .2; background-image: linear-gradient(rgba(255,255,255,.06) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.06) 1px,transparent 1px); background-size: 54px 54px; mask-image: linear-gradient(to right,transparent,black 45%,black); }
-.hero-copy, .hero-visual { position: relative; z-index: 1; }
+.hero-copy { position: relative; z-index: 1; }
 .eyebrow { display: inline-flex; align-items: center; gap: 9px; margin-bottom: 22px; color: #f5cd79; font-size: 12px; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; }
 .eyebrow i { width: 8px; height: 8px; border-radius: 50%; background: var(--green); box-shadow: 0 0 0 5px rgba(241,184,75,.12); }
 .hero h1 { max-width: 750px; font-size: clamp(44px,6vw,76px); line-height: 1.02; letter-spacing: -.055em; }
@@ -60,13 +60,6 @@ h1, h2, h3, .logo strong { font-family: "Manrope", sans-serif; }
 .proof-row b { color: #fff; font-size: 13px; }
 .proof-row small { color: #90a89e; font-size: 11px; }
 
-.hero-visual { min-height: 520px; display: grid; place-items: center; }
-.engineering-visual { position: relative; overflow: hidden; border: 1px solid rgba(255,255,255,.14); border-radius: 22px; background: #172331; box-shadow: 0 35px 90px rgba(0,0,0,.35); }
-.engineering-visual > img { width:100%; height:100%; min-height:520px; object-fit:cover; }
-.engineering-visual::after { content:""; position:absolute; inset:0; background:linear-gradient(0deg,rgba(11,18,27,.88),rgba(11,18,27,.08) 65%); }
-.engineering-overlay { position:absolute; left:24px; right:24px; bottom:24px; z-index:1; display:grid; gap:5px; }
-.engineering-overlay span { color:var(--green); font-size:10px; font-weight:700; letter-spacing:.11em; text-transform:uppercase; }
-.engineering-overlay strong { font:700 18px "Manrope",sans-serif; }
 .dashboard-preview { width: 100%; max-width: 560px; padding: 20px; border: 1px solid rgba(255,255,255,.15); border-radius: 22px; background: rgba(10,35,27,.82); box-shadow: 0 35px 90px rgba(0,0,0,.35); backdrop-filter: blur(14px); transform: perspective(1200px) rotateY(-5deg) rotateX(2deg); }
 .preview-top { display: flex; justify-content: space-between; align-items: center; padding-bottom: 15px; border-bottom: 1px solid rgba(255,255,255,.1); }
 .preview-logo { display: flex; align-items: center; gap: 7px; color: #edf8f3; font-size: 11px; font-weight: 700; }
@@ -381,9 +374,8 @@ h1, h2, h3, .logo strong { font-family: "Manrope", sans-serif; }
   .site-header nav.open { display: grid; }
   .site-header nav a { padding: 11px 13px; }
   .site-header nav .nav-cta { margin: 4px 0 0; text-align: center; }
-  .hero { grid-template-columns: 1fr; padding: 130px 24px 70px; }
+  .hero { padding: 130px 24px 70px; }
   .hero-copy { max-width: 670px; }
-  .hero-visual { min-height: 480px; }
   .floating-alert { left: 0; }
   .floating-report { right: 0; }
   .trust-strip { flex-wrap: wrap; justify-content: flex-start; }
@@ -408,7 +400,6 @@ h1, h2, h3, .logo strong { font-family: "Manrope", sans-serif; }
   .hero-actions .button { width: 100%; }
   .proof-row { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
   .proof-row span:last-child { grid-column: 1/-1; }
-  .hero-visual { min-height: 410px; }
   .dashboard-preview { padding: 13px; transform: none; }
   .preview-kpis { grid-template-columns: 1fr 1fr; }
   .preview-kpis > div:last-child { grid-column: 1/-1; }
