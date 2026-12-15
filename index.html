@@ -201,8 +201,85 @@ form button{font:inherit;font-weight:600;padding:9px 16px;border:0;border-radius
 #toast{position:fixed;bottom:18px;left:50%;transform:translateX(-50%);background:var(--ink);color:#fff;padding:10px 18px;border-radius:8px;opacity:0;transition:opacity .2s;pointer-events:none;z-index:20}
 #toast.on{opacity:1}
 footer{max-width:1180px;margin:0 auto;padding:0 clamp(12px,3vw,24px) 24px;color:var(--mut);font-size:12px}
+.app-shell{min-height:100vh;display:grid;grid-template-columns:248px minmax(0,1fr)}
+.sidebar{position:fixed;inset:0 auto 0 0;z-index:20;width:248px;display:flex;flex-direction:column;padding:22px 14px 16px;background:var(--deep2);color:#eef8f3;border-right:1px solid rgba(255,255,255,.09);box-shadow:12px 0 35px rgba(10,27,22,.12)}
+.sidebar-close{position:absolute;top:18px;right:14px;display:none;width:34px;height:34px;border:1px solid rgba(255,255,255,.16);border-radius:9px;background:rgba(255,255,255,.06);color:#fff;font-size:21px}
+.sidebar-brand{display:flex;align-items:center;gap:11px;padding:2px 8px 22px;border-bottom:1px solid rgba(255,255,255,.1)}
+.sidebar-brand strong,.sidebar-brand small{display:block}
+.sidebar-brand strong{font-size:15px;line-height:1.2}
+.sidebar-brand small{margin-top:3px;color:#91aea4;font-size:11px}
+.sidebar-mark{width:38px;height:38px;display:grid;place-items:center;flex:none;border:1px solid rgba(255,255,255,.18);border-radius:11px;background:rgba(255,255,255,.09);color:#91dfc1;font-size:18px}
+.sidebar-label{padding:22px 11px 8px;color:#78968b;font-size:10px;font-weight:700;letter-spacing:.14em;text-transform:uppercase}
+.sidebar nav{display:grid;gap:5px;padding:0;overflow:visible;border:0;background:transparent;box-shadow:none;position:static}
+.sidebar nav button{position:relative;display:flex;align-items:center;gap:10px;width:100%;padding:11px 12px;border:0;border-radius:9px;color:#a9beb6;background:transparent;font-size:13px;font-weight:600;text-align:left;white-space:nowrap}
+.sidebar nav button::before{content:"";width:6px;height:6px;border:1px solid #78968b;border-radius:2px}
+.sidebar nav button:hover{color:#fff;background:rgba(255,255,255,.07)}
+.sidebar nav button.on{color:#fff;background:rgba(108,204,169,.14);border:0;box-shadow:inset 3px 0 #72cbaa}
+.sidebar nav button.on::before{border-color:#72cbaa;background:#72cbaa}
+.sidebar-site-link{display:flex;align-items:center;gap:8px;margin:14px 4px 0;padding:10px 11px;border:1px solid rgba(255,255,255,.1);border-radius:9px;color:#9fb4ab;font-size:11px;font-weight:700}
+.sidebar-site-link:hover{border-color:rgba(67,210,155,.35);color:#fff;background:rgba(255,255,255,.05)}
+.sidebar-status{display:flex;align-items:center;gap:10px;margin-top:auto;padding:13px;border:1px solid rgba(255,255,255,.1);border-radius:11px;background:rgba(255,255,255,.05)}
+.sidebar-status strong,.sidebar-status small{display:block}
+.sidebar-status strong{font-size:11px}
+.sidebar-status small{color:#90aa9f;font-size:10px}
+.status-dot{width:9px;height:9px;flex:none;border-radius:50%;background:#55d9a3;box-shadow:0 0 0 5px rgba(85,217,163,.11)}
+.workspace{grid-column:2;min-width:0}
+.workspace header{position:sticky;top:0;z-index:15;min-height:78px;padding:13px clamp(18px,3vw,34px);border-bottom:1px solid var(--line);background:color-mix(in srgb,var(--paper) 92%,transparent);backdrop-filter:blur(16px);box-shadow:0 4px 18px rgba(20,34,29,.04)}
+.page-heading span{display:block;color:var(--mut);font-size:10px;font-weight:700;letter-spacing:.12em;text-transform:uppercase}
+.page-heading h1{margin-top:2px;color:var(--ink);font-size:21px}
+.header-actions{display:flex;align-items:center;gap:10px}
+.header-actions #upd{color:var(--mut)}
+.workspace header .sim{display:inline-flex;align-items:center;gap:6px;margin:0;padding:6px 10px;border:1px solid var(--line);background:var(--paper-soft);color:var(--mut)}
+.workspace header .sim i{width:7px;height:7px;border-radius:50%;background:var(--ok)}
+.workspace header .theme-toggle{border-color:var(--line);background:var(--paper);color:var(--ink)}
+.workspace header .theme-toggle:hover{background:var(--paper-soft)}
+.workspace header .auth-user{color:var(--ink)}
+.workspace header .auth-user button{border-color:var(--line);background:var(--paper);color:var(--deep)}
+.sidebar-toggle{position:relative;z-index:2;display:none;width:40px;height:40px;flex:none;border:1px solid var(--line);border-radius:9px;background:var(--paper);color:var(--ink);font-size:19px}
+.workspace main{max-width:1440px;padding:24px clamp(18px,3vw,34px) 34px}
+.workspace footer{max-width:1440px;padding:0 clamp(18px,3vw,34px) 26px}
+.toolbar{position:relative;border-radius:14px}
+.kpi-grid{gap:14px}
+.kpi-card{min-height:124px;padding:18px;border-radius:14px;transition:transform .2s,box-shadow .2s}
+.kpi-card:hover{transform:translateY(-2px);box-shadow:0 12px 28px rgba(20,34,29,.11)}
+.kpi-card::after{content:"";position:absolute;right:-22px;bottom:-34px;width:90px;height:90px;border-radius:50%;background:color-mix(in srgb,var(--accent,var(--deep)) 8%,transparent)}
+.kpi-label{font-size:12px;text-transform:uppercase;letter-spacing:.04em}
+.kpi-value{font-size:30px}
+.card{border-radius:14px}
+.chart-card{overflow:hidden}
+.chart-wrap{min-height:250px}
+.summary-card{border-left-width:5px}
+.flow{border-radius:12px}
+.stage{position:relative}
+.stage.slow{background:var(--bad-bg)}
+.split-grid,.grid,.health-grid,.bottom-grid{align-items:start}
+.report-action,.package-card,.platform-panel,.commercial-card,.health-card{transition:transform .2s,border-color .2s,box-shadow .2s}
+.report-action:hover,.package-card:hover,.platform-panel:hover,.commercial-card:hover,.health-card:hover{transform:translateY(-2px);border-color:color-mix(in srgb,var(--deep) 30%,var(--line));box-shadow:var(--shadow)}
 @media(max-width:840px){.kpi-grid,.health-grid,.service-grid,.security-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.flow{grid-template-columns:repeat(2,minmax(0,1fr))}.stage:nth-child(2){border-right:0}.stage:nth-child(-n+2){border-bottom:1px solid var(--line)}.summary-grid,.split-grid,.roi-grid,.platform-grid{grid-template-columns:1fr}.report-grid,.config-grid,.commercial-grid,.package-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:560px){header{align-items:flex-start}.kpi-grid,.health-grid,.service-grid,.security-grid{grid-template-columns:1fr}.flow{grid-template-columns:1fr}.stage{border-right:0;border-bottom:1px solid var(--line)}.stage:last-child{border-bottom:0}.card{padding:15px}.section-heading{align-items:flex-start;flex-direction:column}.chart-wrap svg{min-width:560px}.row{align-items:flex-start}.row>span:last-child{text-align:right}.toolbar{align-items:stretch}.filters{display:grid;width:100%;grid-template-columns:1fr}.filters label,.filters select,.filters input{width:100%}.trend,.report-grid,.config-grid,.commercial-grid,.package-grid,.roi-result{grid-template-columns:1fr}.platform-form .inline{grid-template-columns:1fr}}
+@media(max-width:900px){
+  .app-shell{grid-template-columns:1fr}
+  .sidebar{transform:translateX(-100%);transition:transform .25s ease;box-shadow:18px 0 48px rgba(0,0,0,.28)}
+  .sidebar.open{transform:translateX(0)}
+  .sidebar-close{display:block}
+  .workspace{grid-column:1}
+  .sidebar-toggle{display:block}
+  .workspace header{gap:12px}
+  .page-heading{flex:1}
+  .header-actions #upd,.header-actions .sim{display:none}
+  .workspace header .theme-toggle{width:40px;height:40px;padding:0;justify-content:center}
+  .workspace header .theme-toggle #themeLabel{display:none}
+}
+@media(max-width:560px){
+  .workspace header{min-height:70px;padding:12px 14px}
+  .page-heading span{display:none}
+  .page-heading h1{font-size:17px}
+  .header-actions{gap:6px}
+  .workspace header .auth-user{display:none}
+  .workspace main{padding:16px 12px 26px}
+  .workspace footer{padding:0 12px 22px}
+  .kpi-card{min-height:auto}
+}
 @media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important;transition:none!important}}
 </style>
 </head>
@@ -232,12 +309,28 @@ footer{max-width:1180px;margin:0 auto;padding:0 clamp(12px,3vw,24px) 24px;color:
   </div>
   </div>
 </section>
-<header>
-  <div><h1>Smart Production Pilot</h1><small>Live site view</small></div>
-  <div><span class="sim">Simulated data</span> <small id="upd"></small> <span class="auth-user" id="authUser" hidden><span id="authUserEmail"></span><button id="signOut" type="button">Sign out</button></span> <button class="theme-toggle" id="themeToggle" type="button" aria-label="Switch to dark theme" aria-pressed="false"><span class="theme-icon" aria-hidden="true">🌙</span><span id="themeLabel">Dark mode</span></button></div>
-</header>
-<nav id="nav" aria-label="Dashboard sections"></nav>
-<main>
+<div class="app-shell">
+  <aside class="sidebar" id="sidebar">
+    <button class="sidebar-close" id="sidebarClose" type="button" aria-label="Close navigation">×</button>
+    <div class="sidebar-brand">
+      <span class="sidebar-mark" aria-hidden="true">◆</span>
+      <span><strong>Smart Monitoring</strong><small>Operations workspace</small></span>
+    </div>
+    <div class="sidebar-label">Workspace</div>
+    <nav id="nav" aria-label="Dashboard sections"></nav>
+    <a class="sidebar-site-link" href="website.html">↗ Marketing website</a>
+    <div class="sidebar-status">
+      <span class="status-dot" aria-hidden="true"></span>
+      <span><strong>System online</strong><small>12 devices connected</small></span>
+    </div>
+  </aside>
+  <div class="workspace">
+    <header>
+      <button class="sidebar-toggle" id="sidebarToggle" type="button" aria-label="Open navigation" aria-expanded="false">☰</button>
+      <div class="page-heading"><span>Operations dashboard</span><h1>Smart Production Pilot</h1></div>
+      <div class="header-actions"><span class="sim"><i></i>Simulated data</span><small id="upd"></small><span class="auth-user" id="authUser" hidden><span id="authUserEmail"></span><button id="signOut" type="button">Sign out</button></span><button class="theme-toggle" id="themeToggle" type="button" aria-label="Switch to dark theme" aria-pressed="false"><span class="theme-icon" aria-hidden="true">🌙</span><span id="themeLabel">Dark mode</span></button></div>
+    </header>
+    <main>
   <section class="tab on" id="t0" role="tabpanel" aria-labelledby="tab0" aria-hidden="false">
     <div class="toolbar">
       <div class="filters" aria-label="Dashboard filters">
@@ -439,7 +532,9 @@ footer{max-width:1180px;margin:0 auto;padding:0 clamp(12px,3vw,24px) 24px;color:
     </div>
   </section>
 </main>
-<footer>Prototype with simulated numbers. Nothing here is connected to real sensors yet.</footer>
+    <footer>Prototype with simulated numbers. Nothing here is connected to real sensors yet.</footer>
+  </div>
+</div>
 <div id="toast" role="status"></div>
 
 <script>
@@ -764,6 +859,9 @@ $('nav').addEventListener('click',e=>{const i=e.target.dataset.i;if(i==null)retu
  document.querySelectorAll('nav button').forEach(b=>{const active=b.dataset.i==i;b.classList.toggle('on',active);b.setAttribute('aria-selected',active);b.tabIndex=active?0:-1});
  document.querySelectorAll('.tab').forEach((s,j)=>{const active=j==i;s.classList.toggle('on',active);s.setAttribute('aria-hidden',!active)});render()});
 $('nav').addEventListener('keydown',e=>{if(!['ArrowLeft','ArrowRight','Home','End'].includes(e.key))return;e.preventDefault();const current=Number(e.target.dataset.i),next=e.key=='Home'?0:e.key=='End'?tabs.length-1:(current+(e.key=='ArrowRight'?1:-1)+tabs.length)%tabs.length;$(`tab${next}`).focus();$(`tab${next}`).click()});
+$('sidebarToggle').addEventListener('click',()=>{const open=$('sidebar').classList.toggle('open');$('sidebarToggle').setAttribute('aria-expanded',open)});
+$('sidebarClose').addEventListener('click',()=>{$('sidebar').classList.remove('open');$('sidebarToggle').setAttribute('aria-expanded','false')});
+document.querySelectorAll('#nav button').forEach(button=>button.addEventListener('click',()=>{$('sidebar').classList.remove('open');$('sidebarToggle').setAttribute('aria-expanded','false')}));
 $('stg').innerHTML=stages.map((s,i)=>`<option value="${i}">${s.n}</option>`).join('');
 $('cnt').addEventListener('submit',e=>{e.preventDefault();const s=stages[$('stg').value];s.v=+$('num').value;$('num').value='';render();
  $('toast').textContent=`Saved: ${s.n}, ${s.v} ${site.unit} this hour`;$('toast').classList.add('on');setTimeout(()=>$('toast').classList.remove('on'),2200)});
