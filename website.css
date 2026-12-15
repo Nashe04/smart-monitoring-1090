@@ -126,6 +126,21 @@ h1, h2, h3, .logo strong { font-family: "Manrope", sans-serif; }
 .problem-grid h3 { margin-bottom: 12px; font-size: 19px; line-height: 1.25; }
 .problem-grid p { color: var(--muted); font-size: 14px; }
 
+.group-section { background: #0c211a; }
+.group-companies { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+.group-companies article { display: grid; grid-template-columns: minmax(220px,.85fr) 1fr; overflow: hidden; border: 1px solid var(--line); border-radius: 18px; background: rgba(255,255,255,.045); }
+.group-company-media { position: relative; min-height: 310px; overflow: hidden; }
+.group-company-media::after { content:""; position:absolute; inset:0; background:linear-gradient(90deg,transparent,rgba(7,23,19,.35)); }
+.group-company-media img { width:100%; height:100%; object-fit:cover; transition:transform .5s ease; }
+.group-companies article:hover .group-company-media img { transform:scale(1.05); }
+.group-company-media > span { position:absolute; left:18px; top:18px; z-index:1; width:34px; height:34px; display:grid; place-items:center; border-radius:9px; background:rgba(7,23,19,.78); color:var(--green); font-size:10px; font-weight:800; backdrop-filter:blur(8px); }
+.group-company-copy { display:flex; flex-direction:column; align-items:flex-start; padding:28px; }
+.group-company-copy small { color:var(--green); font-size:10px; font-weight:700; letter-spacing:.1em; text-transform:uppercase; }
+.group-company-copy h3 { margin:14px 0 10px; font-size:28px; }
+.group-company-copy p { color:#9fb3aa; font-size:13px; }
+.group-company-copy a { display:flex; gap:8px; margin-top:auto; padding-top:24px; color:#fff; font-size:12px; font-weight:700; }
+.group-company-copy a:hover { color:var(--green); }
+
 .solutions-section,.industries-section { background: var(--ink); color: #fff; }
 .light-heading .kicker { color: var(--green); }
 .light-heading > p { color: #9fb3aa; }
@@ -233,6 +248,11 @@ h1, h2, h3, .logo strong { font-family: "Manrope", sans-serif; }
 .ziop-table i { font-style: normal; }
 .ziop-ok { color: var(--green); }
 .ziop-warn { color: var(--amber); }
+.ziop-photo-strip { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; margin-top: 60px; }
+.ziop-photo-strip figure { position: relative; min-height: 340px; margin: 0; overflow: hidden; border: 1px solid var(--line); border-radius: 18px; background: var(--ink); }
+.ziop-photo-strip img { width:100%; height:100%; object-fit:cover; }
+.ziop-photo-strip figure::after { content:""; position:absolute; inset:0; background:linear-gradient(0deg,rgba(7,23,19,.9),transparent 68%); }
+.ziop-photo-strip figcaption { position:absolute; left:24px; right:24px; bottom:22px; z-index:1; color:#fff; font:700 18px "Manrope",sans-serif; }
 .ziop-problem { display: grid; grid-template-columns: 1fr 1fr; gap: 80px; align-items: end; margin-top: 100px; padding: 38px 0; border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); }
 .ziop-problem h3 { max-width: 700px; font-size: clamp(28px,4vw,44px); line-height: 1.12; letter-spacing: -.035em; }
 .ziop-problem p { color: #9fb3aa; }
@@ -315,6 +335,7 @@ h1, h2, h3, .logo strong { font-family: "Manrope", sans-serif; }
   .steps article { margin: 0 !important; }
   .cta-section { grid-template-columns: 1fr 420px; gap: 40px; }
   .ziop-hero { grid-template-columns: 1fr; }
+  .group-companies { grid-template-columns: 1fr; }
   .ziop-modules { grid-template-columns: 1fr 1fr; }
   .ziop-plan-grid { grid-template-columns: 1fr 1fr; }
 }
@@ -336,6 +357,8 @@ h1, h2, h3, .logo strong { font-family: "Manrope", sans-serif; }
   .section { padding: 82px 24px; }
   .section-heading { grid-template-columns: 1fr; gap: 20px; }
   .industry-grid { grid-template-columns: 1fr 1fr; }
+  .group-companies article { grid-template-columns: 1fr; }
+  .group-company-media { min-height: 250px; }
   .terms-section,.cta-section { grid-template-columns: 1fr; gap: 42px; }
   .ziop-problem,.ziop-capabilities,.ziop-pricing-head { grid-template-columns: 1fr; gap: 22px; }
   .ziop-capabilities { margin-top: 80px; }
@@ -377,6 +400,7 @@ h1, h2, h3, .logo strong { font-family: "Manrope", sans-serif; }
   .ziop-workspace { grid-template-columns: 1fr; }
   .ziop-workspace aside { display: none; }
   .ziop-modules,.ziop-feature-list,.ziop-plan-grid,.ziop-addons { grid-template-columns: 1fr; }
+  .ziop-photo-strip { grid-template-columns: 1fr; }
   .ziop-cta { align-items: flex-start; flex-direction: column; padding: 26px; }
   .site-footer { grid-template-columns: 1fr; gap: 35px; }
   .footer-bottom { flex-direction: column; gap: 8px; }
